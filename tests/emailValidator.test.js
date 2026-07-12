@@ -2,7 +2,7 @@
 // Correr: node --test
 const { test } = require('node:test');
 const assert = require('node:assert');
-const { isValidEmail } = require('./emailValidator');
+const { isValidEmail } = require('../src/emailValidator');
 
 const validos = [
   'user@example.com',
